@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Olá, eu sou Eduardo César
 
-<!--
-**eduhubfull/eduhubfull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Engenheiro de Software** com mais de 10 anos de experiência em desenvolvimento de aplicações **web e mobile**, atuando como desenvolvedor **full stack** e especialista em soluções escaláveis.
 
-Here are some ideas to get you started:
+🚀 Atualmente me aprofundo em **arquitetura de software** e **soluções com Inteligência Artificial**, aplicando boas práticas de Clean Code, SOLID e Design Patterns em projetos com foco em performance e manutenção.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tecnologias e stacks com que trabalho
+
+### 🧠 Back-end
+- Java (Spring Boot, JPA, Hibernate)
+- Node.js (NestJS, Express)
+- PostgreSQL, MongoDB
+- Kafka, RabbitMQ
+- API REST, JWT, Swagger
+- TDD, JUnit, Mockito
+
+### 🎨 Front-end
+- React (Hooks, Next.js)
+- Angular (RxJS, Angular Material)
+- TypeScript, SASS/SCSS
+- TailwindCSS, Material UI
+
+### ☁️ DevOps & Infra
+- Docker, Docker Compose
+- GitHub Actions, GitLab CI/CD
+- Azure, AWS (básico)
+- Terraform, SonarQube
+
+---
+
+## 📈 Em evolução constante
+
+- 📚 Pós-graduação em **Arquitetura de Software e Soluções com IA**
+- 🤝 Praticante de **Scrum e Kanban**
+- 💡 Acredito em aprendizado contínuo, colaboração em equipe e código limpo como pilares de uma boa engenharia
+
+---
+
+## 🌐 Contato
+
+- ✉️ Email: `eduhubdevfull@gmail.com`
+- 🔗 [LinkedIn](https://www.linkedin.com/in/seu-usuario-linkedin)
+- 📦 [Meus repositórios](https://github.com/eduhubfull)
+
+---
+
+> “A melhor forma de prever o futuro é construí-lo.” – Alan Kay
